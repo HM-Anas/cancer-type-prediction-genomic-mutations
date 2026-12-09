@@ -2,7 +2,7 @@
 
 Code, reference files and results for the MS thesis of Hafiz Muhammad Anas (CT-071/2025),
 MS Computer Science and Information Technology, NED University of Engineering and Technology,
-Karachi (Fall 2026). Supervisor: Dr. Muhammed Umer Farooq. Co-supervisor: Dr. Nisar Ahmed Shar.
+Karachi (Fall 2026). 
 
 Release **v1.0.0** is the version associated with the results reported in the thesis.
 
