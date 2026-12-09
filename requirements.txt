@@ -1,0 +1,13 @@
+# Python 3.11 (tested with 3.11.15)
+numpy==2.4.6
+pandas==3.0.5
+scipy==1.17.1
+scikit-learn==1.9.1
+matplotlib
+seaborn
+requests
+pyranges
+xgboost
+joblib
+# tkinter is part of the Python standard library
+# (on Ubuntu/WSL install it with: sudo apt install python3-tk)

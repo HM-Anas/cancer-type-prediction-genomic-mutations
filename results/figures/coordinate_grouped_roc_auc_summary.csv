@@ -1,0 +1,2 @@
+Configuration,Validation,Records,Cancer_types,Accuracy_from_OOF_labels,Macro_ROC_AUC_OvR,Weighted_ROC_AUC_OvR,Micro_ROC_AUC,Macro_average_curve_AUC,Confusion_matrix_records,Confusion_matrix_correct
+C — Baseline + RegulomeDB,10-fold StratifiedGroupKFold by Coordinate (Gradient Boosting) pooled OOF,215,11,0.5395348837209303,0.8415694102142882,0.8485427795681726,0.8601341265548945,0.8421101721004628,215,116

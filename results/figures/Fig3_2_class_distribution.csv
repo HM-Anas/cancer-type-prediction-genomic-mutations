@@ -1,0 +1,12 @@
+Cancer_type,label,records,genes,RegulomeDB,RBP,TSS
+haematopoietic_and_lymphoid_tissue/lymphoid_neoplasm,Lymphoid neoplasm,32,21,12.5,65.6,78.1
+haematopoietic_and_lymphoid_tissue/haematopoietic_neoplasm,Haematopoietic neoplasm,30,13,0.0,53.3,83.3
+endometrium/carcinoma,Endometrium carcinoma,29,18,0.0,62.1,93.1
+soft_tissue/gastrointestinal_stromal_tumour,GIST,24,23,87.5,33.3,79.2
+oesophagus/other,Oesophagus other,22,13,0.0,59.1,90.9
+meninges/meningioma,Meningioma,19,13,57.9,57.9,57.9
+breast/carcinoma,Breast carcinoma,16,5,0.0,62.5,93.8
+central_nervous_system/glioma,CNS glioma,11,6,9.1,63.6,100.0
+large_intestine/adenoma,Large intestine adenoma,11,4,9.1,18.2,18.2
+pancreas/other,Pancreas other,11,9,0.0,54.5,81.8
+lung/carcinoma,Lung carcinoma,10,3,0.0,100.0,100.0

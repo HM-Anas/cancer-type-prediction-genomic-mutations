@@ -1,0 +1,5 @@
+﻿Region_set,Target,Regions,Target_unique_positions,Target_positions_after_leave_out,Observed_regions_hit,Observed_rate_percent,Control_mean_hit,Control_SD_hit,Control_min_hit,Control_max_hit,Empirical_one_sided_p,Control_sets,Seed,Buffer_bp,Control_windows_from_same_chromosome_fallback
+RegulomeDB: 46_RegulomeDB_Sites_extended_10bp.bed,ClinVar: clinvar_snv.bed,45,135427,135056,27,60.0,9.128,2.5115580670022193,2,17,0.000999000999000999,1000,42,100,0
+RegulomeDB: 46_RegulomeDB_Sites_extended_10bp.bed,COSMIC: cosmic_snv.bed,45,19508,19137,4,8.88888888888889,0.293,0.530502056954007,0,3,0.000999000999000999,1000,42,100,0
+Common-RBP: 240_Common_RBP_Sites_extended_10bp.bed,ClinVar: clinvar_snv.bed,218,135427,135056,161,73.85321100917432,17.004,3.6893895966129135,7,28,0.000999000999000999,1000,42,100,0
+Common-RBP: 240_Common_RBP_Sites_extended_10bp.bed,COSMIC: cosmic_snv.bed,218,19508,19137,48,22.01834862385321,1.398,1.23171145692208,0,7,0.000999000999000999,1000,42,100,0

@@ -1,0 +1,57 @@
+# Jupyter and Python
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+*.pkl
+*.zip
+.venv/
+venv/
+
+# Large public downloads (see references/README.txt)
+*.gtf
+*.gtf.gz
+clinvar_variant_summary.txt
+clinvar_all_mutations.bed
+clinvar_pathogenic*.bed
+ENCFF250UJY.tsv
+regulome_*.bed
+dbsnp_*.bed
+merged_proteins/
+
+# COSMIC-derived files (COSMIC licence: not redistributed)
+cmc_export.tsv
+cosmic_*
+random_COSMIC_*
+merged_*.bed
+final_clean_intersection*
+final_overlap*
+final_grouped*
+coordinate_intersection_*
+coordinate_ML_*
+*_match*.bed
+*_matched_unique_cosmic_records.bed
+exact_common_variants*
+rare_variants*
+nearby_*
+random_397_*
+random_common_*
+random_rare_*
+final_gene_annotations*
+final_397_variants_with_alleles.tsv
+*_mutation_records.csv
+genomic_mutation_annotations.csv
+annotated_variants_with_regions.csv
+TSS_COSMIC_ClinVar_intersection.bed
+46_RegulomeDB_Sites*
+240_Common_RBP_Sites*
+Common_RBP_HepG2_K562_*
+pipeline_logs/
+
+# Local documents
+*.docx
+*.xlsx
+
+# Kept on this computer, not uploaded
+results/figures/*.ipynb
+results/allele_sensitivity/fisher_exact_test_results.csv
+results/allele_sensitivity/leaveout_matched_results.csv

@@ -1,0 +1,6 @@
+﻿Cancer_type,Support_true_records,Correct_predictions,Predicted_records,Precision,Precision_percent,Recall,Recall_percent,F1_score,F1_percent,Feature_configuration,Validation
+breast/carcinoma,14,5,13,0.38461538461538464,38.46153846153847,0.35714285714285715,35.714285714285715,0.37037037037037035,37.03703703703704,G — Baseline + ALT,Pooled 10-fold StratifiedGroupKFold OOF (Coordinate groups)
+endometrium/carcinoma,27,18,28,0.6428571428571429,64.28571428571429,0.6666666666666666,66.66666666666666,0.6545454545454545,65.45454545454545,G — Baseline + ALT,Pooled 10-fold StratifiedGroupKFold OOF (Coordinate groups)
+haematopoietic_and_lymphoid_tissue/haematopoietic_neoplasm,28,21,29,0.7241379310344828,72.41379310344827,0.75,75.0,0.7368421052631579,73.68421052631578,G — Baseline + ALT,Pooled 10-fold StratifiedGroupKFold OOF (Coordinate groups)
+haematopoietic_and_lymphoid_tissue/lymphoid_neoplasm,26,17,26,0.6538461538461539,65.38461538461539,0.6538461538461539,65.38461538461539,0.6538461538461539,65.38461538461539,G — Baseline + ALT,Pooled 10-fold StratifiedGroupKFold OOF (Coordinate groups)
+oesophagus/other,10,3,9,0.3333333333333333,33.33333333333333,0.3,30.0,0.3157894736842105,31.57894736842105,G — Baseline + ALT,Pooled 10-fold StratifiedGroupKFold OOF (Coordinate groups)

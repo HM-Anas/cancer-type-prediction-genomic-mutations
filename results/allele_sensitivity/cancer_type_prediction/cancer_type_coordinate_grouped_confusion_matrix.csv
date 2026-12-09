@@ -1,0 +1,6 @@
+﻿True_cancer_type,Predicted: breast/carcinoma,Predicted: endometrium/carcinoma,Predicted: haematopoietic_and_lymphoid_tissue/haematopoietic_neoplasm,Predicted: haematopoietic_and_lymphoid_tissue/lymphoid_neoplasm,Predicted: oesophagus/other
+breast/carcinoma,5,4,0,1,4
+endometrium/carcinoma,3,18,3,3,0
+haematopoietic_and_lymphoid_tissue/haematopoietic_neoplasm,0,3,21,3,1
+haematopoietic_and_lymphoid_tissue/lymphoid_neoplasm,1,3,4,17,1
+oesophagus/other,4,0,1,2,3

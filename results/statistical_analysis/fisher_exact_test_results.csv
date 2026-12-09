@@ -1,0 +1,5 @@
+﻿Feature,Observed_dataset,Observed_n,Observed_overlap,Observed_rate_percent,Control_n,Control_overlap,Control_rate_percent,Contingency_table,Odds_ratio,Two_sided_p_value,One_sided_p_value,ClinVar_unique_SNVs,ClinVar_SNVs_overlapping_observed_regions,ClinVar_SNVs_overlapping_control_regions,Dataset
+RegulomeDB region occupancy,ClinVar pathogenic SNVs,45,45,100.0,46,1,2.1739130434782608,"[[45, 0], [1, 45]]",inf,2.2882434585794574e-25,2.239557427545852e-25,135427,115,1,ClinVar
+Common-RBP region occupancy,ClinVar pathogenic SNVs,218,218,100.0,240,17,7.083333333333333,"[[218, 0], [17, 223]]",inf,1.9548226830292814e-111,1.9306544042536375e-111,135427,656,24,ClinVar
+RegulomeDB region occupancy,ClinVar pathogenic SNVs,45,45,100.0,46,0,0.0,"[[45, 0], [0, 46]]",inf,4.868603103360547e-27,4.868603103360547e-27,19508,56,0,COSMIC
+Common-RBP region occupancy,ClinVar pathogenic SNVs,218,218,100.0,240,7,2.9166666666666665,"[[218, 0], [7, 233]]",inf,3.2208496446878467e-124,3.2208496446878467e-124,19508,257,8,COSMIC

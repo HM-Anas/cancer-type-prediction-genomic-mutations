@@ -1,0 +1,211 @@
+﻿Validation,Feature_Configuration,Fold,Train_records,Validation_records,Accuracy,Balanced_Accuracy,Macro_F1,Macro_ROC_AUC_OvR
+10-fold StratifiedKFold (benchmark),A — Baseline,1,94,11,0.5454545454545454,0.5333333333333333,0.54,0.8683333333333334
+10-fold StratifiedKFold (benchmark),A — Baseline,2,94,11,0.8181818181818182,0.7333333333333333,0.71,0.9208333333333332
+10-fold StratifiedKFold (benchmark),A — Baseline,3,94,11,0.6363636363636364,0.5666666666666667,0.5599999999999999,0.8699999999999999
+10-fold StratifiedKFold (benchmark),A — Baseline,4,94,11,0.36363636363636365,0.29999999999999993,0.2742857142857143,0.7494444444444445
+10-fold StratifiedKFold (benchmark),A — Baseline,5,94,11,0.36363636363636365,0.3333333333333333,0.29333333333333333,0.7766666666666667
+10-fold StratifiedKFold (benchmark),A — Baseline,6,95,10,0.6,0.4333333333333333,0.39333333333333337,0.8736111111111111
+10-fold StratifiedKFold (benchmark),A — Baseline,7,95,10,0.6,0.4333333333333333,0.43809523809523804,0.8047619047619048
+10-fold StratifiedKFold (benchmark),A — Baseline,8,95,10,0.6,0.5666666666666667,0.4847619047619047,0.8988095238095237
+10-fold StratifiedKFold (benchmark),A — Baseline,9,95,10,0.6,0.4666666666666666,0.45999999999999996,0.9174603174603174
+10-fold StratifiedKFold (benchmark),A — Baseline,10,95,10,0.5,0.5333333333333333,0.4276190476190475,0.9015873015873016
+10-fold StratifiedGroupKFold by Gene (secondary),A — Baseline,1,85,20,0.1,0.2,0.10105263157894737,0.5405982905982906
+10-fold StratifiedGroupKFold by Gene (secondary),A — Baseline,2,91,14,0.07142857142857142,0.125,0.08,
+10-fold StratifiedGroupKFold by Gene (secondary),A — Baseline,3,95,10,0.8,0.6666666666666666,0.41794871794871796,
+10-fold StratifiedGroupKFold by Gene (secondary),A — Baseline,4,95,10,0.2,0.3333333333333333,0.13333333333333333,
+10-fold StratifiedGroupKFold by Gene (secondary),A — Baseline,5,97,8,0.0,0.0,0.0,
+10-fold StratifiedGroupKFold by Gene (secondary),A — Baseline,6,97,8,0.5,0.375,0.26666666666666666,
+10-fold StratifiedGroupKFold by Gene (secondary),A — Baseline,7,95,10,0.1,0.1,0.03636363636363636,0.3578373015873016
+10-fold StratifiedGroupKFold by Gene (secondary),A — Baseline,8,96,9,0.3333333333333333,0.25,0.15,
+10-fold StratifiedGroupKFold by Gene (secondary),A — Baseline,9,97,8,0.5,0.4444444444444444,0.25,
+10-fold StratifiedGroupKFold by Gene (secondary),A — Baseline,10,97,8,0.375,0.3333333333333333,0.12,
+10-fold StratifiedGroupKFold by Coordinate (primary),A — Baseline,1,94,11,0.45454545454545453,0.4,0.35333333333333333,0.8069444444444445
+10-fold StratifiedGroupKFold by Coordinate (primary),A — Baseline,2,94,11,0.5454545454545454,0.5333333333333333,0.4809523809523809,0.9133333333333333
+10-fold StratifiedGroupKFold by Coordinate (primary),A — Baseline,3,94,11,0.5454545454545454,0.5333333333333333,0.5142857142857142,0.8016666666666665
+10-fold StratifiedGroupKFold by Coordinate (primary),A — Baseline,4,94,11,0.5454545454545454,0.4,0.4076190476190476,0.835
+10-fold StratifiedGroupKFold by Coordinate (primary),A — Baseline,5,94,11,0.7272727272727273,0.6,0.5714285714285714,0.9494444444444445
+10-fold StratifiedGroupKFold by Coordinate (primary),A — Baseline,6,95,10,0.6,0.5333333333333333,0.5066666666666666,0.8356150793650794
+10-fold StratifiedGroupKFold by Coordinate (primary),A — Baseline,7,95,10,0.8,0.7333333333333333,0.6647619047619047,0.9523809523809523
+10-fold StratifiedGroupKFold by Coordinate (primary),A — Baseline,8,95,10,0.5,0.5,0.4533333333333333,0.784920634920635
+10-fold StratifiedGroupKFold by Coordinate (primary),A — Baseline,9,95,10,0.6,0.4666666666666666,0.41142857142857137,0.89375
+10-fold StratifiedGroupKFold by Coordinate (primary),A — Baseline,10,95,10,0.7,0.6333333333333333,0.5933333333333333,0.9135912698412698
+10-fold StratifiedKFold (benchmark),B — Baseline + RBP,1,94,11,0.5454545454545454,0.5333333333333333,0.54,0.9133333333333333
+10-fold StratifiedKFold (benchmark),B — Baseline + RBP,2,94,11,0.8181818181818182,0.7333333333333333,0.71,0.9208333333333332
+10-fold StratifiedKFold (benchmark),B — Baseline + RBP,3,94,11,0.45454545454545453,0.4,0.39333333333333337,0.8877777777777778
+10-fold StratifiedKFold (benchmark),B — Baseline + RBP,4,94,11,0.36363636363636365,0.29999999999999993,0.2742857142857143,0.7383333333333333
+10-fold StratifiedKFold (benchmark),B — Baseline + RBP,5,94,11,0.36363636363636365,0.3333333333333333,0.2742857142857143,0.8633333333333333
+10-fold StratifiedKFold (benchmark),B — Baseline + RBP,6,95,10,0.6,0.4333333333333333,0.39333333333333337,0.8736111111111111
+10-fold StratifiedKFold (benchmark),B — Baseline + RBP,7,95,10,0.5,0.36666666666666664,0.38476190476190475,0.7920634920634921
+10-fold StratifiedKFold (benchmark),B — Baseline + RBP,8,95,10,0.6,0.5666666666666667,0.4847619047619047,0.8988095238095237
+10-fold StratifiedKFold (benchmark),B — Baseline + RBP,9,95,10,0.6,0.4666666666666666,0.4714285714285714,0.9174603174603174
+10-fold StratifiedKFold (benchmark),B — Baseline + RBP,10,95,10,0.5,0.5333333333333333,0.4276190476190475,0.9428571428571428
+10-fold StratifiedGroupKFold by Gene (secondary),B — Baseline + RBP,1,85,20,0.1,0.2,0.11636363636363636,0.5285714285714286
+10-fold StratifiedGroupKFold by Gene (secondary),B — Baseline + RBP,2,91,14,0.0,0.0,0.0,
+10-fold StratifiedGroupKFold by Gene (secondary),B — Baseline + RBP,3,95,10,0.8,0.6666666666666666,0.41794871794871796,
+10-fold StratifiedGroupKFold by Gene (secondary),B — Baseline + RBP,4,95,10,0.2,0.3333333333333333,0.13333333333333333,
+10-fold StratifiedGroupKFold by Gene (secondary),B — Baseline + RBP,5,97,8,0.0,0.0,0.0,
+10-fold StratifiedGroupKFold by Gene (secondary),B — Baseline + RBP,6,97,8,0.5,0.375,0.26666666666666666,
+10-fold StratifiedGroupKFold by Gene (secondary),B — Baseline + RBP,7,95,10,0.1,0.1,0.03636363636363636,0.3239087301587301
+10-fold StratifiedGroupKFold by Gene (secondary),B — Baseline + RBP,8,96,9,0.3333333333333333,0.25,0.15,
+10-fold StratifiedGroupKFold by Gene (secondary),B — Baseline + RBP,9,97,8,0.5,0.4444444444444444,0.25,
+10-fold StratifiedGroupKFold by Gene (secondary),B — Baseline + RBP,10,97,8,0.375,0.3333333333333333,0.12,
+10-fold StratifiedGroupKFold by Coordinate (primary),B — Baseline + RBP,1,94,11,0.36363636363636365,0.3,0.22000000000000003,0.7402777777777777
+10-fold StratifiedGroupKFold by Coordinate (primary),B — Baseline + RBP,2,94,11,0.5454545454545454,0.5333333333333333,0.4809523809523809,0.8966666666666667
+10-fold StratifiedGroupKFold by Coordinate (primary),B — Baseline + RBP,3,94,11,0.5454545454545454,0.5333333333333333,0.5476190476190476,0.8041666666666666
+10-fold StratifiedGroupKFold by Coordinate (primary),B — Baseline + RBP,4,94,11,0.5454545454545454,0.4,0.42666666666666664,0.7983333333333333
+10-fold StratifiedGroupKFold by Coordinate (primary),B — Baseline + RBP,5,94,11,0.7272727272727273,0.6,0.5428571428571429,0.9494444444444445
+10-fold StratifiedGroupKFold by Coordinate (primary),B — Baseline + RBP,6,95,10,0.6,0.5333333333333333,0.5066666666666666,0.8260912698412698
+10-fold StratifiedGroupKFold by Coordinate (primary),B — Baseline + RBP,7,95,10,0.8,0.7333333333333333,0.6647619047619047,0.9079365079365079
+10-fold StratifiedGroupKFold by Coordinate (primary),B — Baseline + RBP,8,95,10,0.5,0.5,0.4533333333333333,0.8388888888888889
+10-fold StratifiedGroupKFold by Coordinate (primary),B — Baseline + RBP,9,95,10,0.6,0.4666666666666666,0.41142857142857137,0.8842261904761906
+10-fold StratifiedGroupKFold by Coordinate (primary),B — Baseline + RBP,10,95,10,0.7,0.6333333333333333,0.5933333333333333,0.930952380952381
+10-fold StratifiedKFold (benchmark),C — Baseline + RegulomeDB,1,94,11,0.5454545454545454,0.5333333333333333,0.54,0.8600000000000001
+10-fold StratifiedKFold (benchmark),C — Baseline + RegulomeDB,2,94,11,0.8181818181818182,0.7333333333333333,0.71,0.9375
+10-fold StratifiedKFold (benchmark),C — Baseline + RegulomeDB,3,94,11,0.6363636363636364,0.5666666666666667,0.5733333333333333,0.8699999999999999
+10-fold StratifiedKFold (benchmark),C — Baseline + RegulomeDB,4,94,11,0.36363636363636365,0.29999999999999993,0.2742857142857143,0.7494444444444445
+10-fold StratifiedKFold (benchmark),C — Baseline + RegulomeDB,5,94,11,0.36363636363636365,0.3333333333333333,0.2742857142857143,0.7766666666666667
+10-fold StratifiedKFold (benchmark),C — Baseline + RegulomeDB,6,95,10,0.6,0.4333333333333333,0.39333333333333337,0.8736111111111111
+10-fold StratifiedKFold (benchmark),C — Baseline + RegulomeDB,7,95,10,0.6,0.4333333333333333,0.43809523809523804,0.8142857142857144
+10-fold StratifiedKFold (benchmark),C — Baseline + RegulomeDB,8,95,10,0.5,0.4666666666666667,0.3633333333333333,0.8988095238095237
+10-fold StratifiedKFold (benchmark),C — Baseline + RegulomeDB,9,95,10,0.6,0.4666666666666666,0.4714285714285714,0.9174603174603174
+10-fold StratifiedKFold (benchmark),C — Baseline + RegulomeDB,10,95,10,0.5,0.5333333333333333,0.4276190476190475,0.9428571428571428
+10-fold StratifiedGroupKFold by Gene (secondary),C — Baseline + RegulomeDB,1,85,20,0.1,0.2,0.03636363636363636,0.5405982905982906
+10-fold StratifiedGroupKFold by Gene (secondary),C — Baseline + RegulomeDB,2,91,14,0.07142857142857142,0.125,0.08,
+10-fold StratifiedGroupKFold by Gene (secondary),C — Baseline + RegulomeDB,3,95,10,0.8,0.6666666666666666,0.41794871794871796,
+10-fold StratifiedGroupKFold by Gene (secondary),C — Baseline + RegulomeDB,4,95,10,0.2,0.3333333333333333,0.13333333333333333,
+10-fold StratifiedGroupKFold by Gene (secondary),C — Baseline + RegulomeDB,5,97,8,0.0,0.0,0.0,
+10-fold StratifiedGroupKFold by Gene (secondary),C — Baseline + RegulomeDB,6,97,8,0.5,0.375,0.26666666666666666,
+10-fold StratifiedGroupKFold by Gene (secondary),C — Baseline + RegulomeDB,7,95,10,0.3,0.2,0.1,0.3239087301587301
+10-fold StratifiedGroupKFold by Gene (secondary),C — Baseline + RegulomeDB,8,96,9,0.3333333333333333,0.25,0.15,
+10-fold StratifiedGroupKFold by Gene (secondary),C — Baseline + RegulomeDB,9,97,8,0.5,0.4444444444444444,0.25,
+10-fold StratifiedGroupKFold by Gene (secondary),C — Baseline + RegulomeDB,10,97,8,0.375,0.3333333333333333,0.12,
+10-fold StratifiedGroupKFold by Coordinate (primary),C — Baseline + RegulomeDB,1,94,11,0.45454545454545453,0.4,0.35333333333333333,0.7958333333333332
+10-fold StratifiedGroupKFold by Coordinate (primary),C — Baseline + RegulomeDB,2,94,11,0.5454545454545454,0.5333333333333333,0.4809523809523809,0.9133333333333333
+10-fold StratifiedGroupKFold by Coordinate (primary),C — Baseline + RegulomeDB,3,94,11,0.5454545454545454,0.5333333333333333,0.5142857142857142,0.8016666666666665
+10-fold StratifiedGroupKFold by Coordinate (primary),C — Baseline + RegulomeDB,4,94,11,0.5454545454545454,0.4,0.4076190476190476,0.8266666666666668
+10-fold StratifiedGroupKFold by Coordinate (primary),C — Baseline + RegulomeDB,5,94,11,0.7272727272727273,0.6,0.5714285714285714,0.9411111111111111
+10-fold StratifiedGroupKFold by Coordinate (primary),C — Baseline + RegulomeDB,6,95,10,0.6,0.5333333333333333,0.5066666666666666,0.8356150793650794
+10-fold StratifiedGroupKFold by Coordinate (primary),C — Baseline + RegulomeDB,7,95,10,0.8,0.7333333333333333,0.6647619047619047,0.9523809523809523
+10-fold StratifiedGroupKFold by Coordinate (primary),C — Baseline + RegulomeDB,8,95,10,0.5,0.5,0.4533333333333333,0.784920634920635
+10-fold StratifiedGroupKFold by Coordinate (primary),C — Baseline + RegulomeDB,9,95,10,0.6,0.4666666666666666,0.41142857142857137,0.839781746031746
+10-fold StratifiedGroupKFold by Coordinate (primary),C — Baseline + RegulomeDB,10,95,10,0.7,0.6333333333333333,0.5933333333333333,0.9135912698412698
+10-fold StratifiedKFold (benchmark),D — Baseline + RBP + RegulomeDB,1,94,11,0.5454545454545454,0.5333333333333333,0.54,0.8966666666666667
+10-fold StratifiedKFold (benchmark),D — Baseline + RBP + RegulomeDB,2,94,11,0.8181818181818182,0.7333333333333333,0.71,0.9375
+10-fold StratifiedKFold (benchmark),D — Baseline + RBP + RegulomeDB,3,94,11,0.45454545454545453,0.4,0.39333333333333337,0.8877777777777778
+10-fold StratifiedKFold (benchmark),D — Baseline + RBP + RegulomeDB,4,94,11,0.36363636363636365,0.29999999999999993,0.2742857142857143,0.7272222222222222
+10-fold StratifiedKFold (benchmark),D — Baseline + RBP + RegulomeDB,5,94,11,0.36363636363636365,0.3333333333333333,0.2742857142857143,0.8438888888888888
+10-fold StratifiedKFold (benchmark),D — Baseline + RBP + RegulomeDB,6,95,10,0.6,0.4333333333333333,0.39333333333333337,0.8736111111111111
+10-fold StratifiedKFold (benchmark),D — Baseline + RBP + RegulomeDB,7,95,10,0.5,0.36666666666666664,0.38476190476190475,0.8142857142857143
+10-fold StratifiedKFold (benchmark),D — Baseline + RBP + RegulomeDB,8,95,10,0.6,0.5666666666666667,0.4847619047619047,0.9113095238095237
+10-fold StratifiedKFold (benchmark),D — Baseline + RBP + RegulomeDB,9,95,10,0.6,0.4666666666666666,0.45999999999999996,0.9174603174603174
+10-fold StratifiedKFold (benchmark),D — Baseline + RBP + RegulomeDB,10,95,10,0.5,0.5333333333333333,0.4276190476190475,0.9238095238095237
+10-fold StratifiedGroupKFold by Gene (secondary),D — Baseline + RBP + RegulomeDB,1,85,20,0.05,0.1,0.02857142857142857,0.52997557997558
+10-fold StratifiedGroupKFold by Gene (secondary),D — Baseline + RBP + RegulomeDB,2,91,14,0.07142857142857142,0.125,0.08,
+10-fold StratifiedGroupKFold by Gene (secondary),D — Baseline + RBP + RegulomeDB,3,95,10,0.8,0.6666666666666666,0.41794871794871796,
+10-fold StratifiedGroupKFold by Gene (secondary),D — Baseline + RBP + RegulomeDB,4,95,10,0.2,0.3333333333333333,0.13333333333333333,
+10-fold StratifiedGroupKFold by Gene (secondary),D — Baseline + RBP + RegulomeDB,5,97,8,0.0,0.0,0.0,
+10-fold StratifiedGroupKFold by Gene (secondary),D — Baseline + RBP + RegulomeDB,6,97,8,0.5,0.375,0.26666666666666666,
+10-fold StratifiedGroupKFold by Gene (secondary),D — Baseline + RBP + RegulomeDB,7,95,10,0.1,0.1,0.03636363636363636,0.3908730158730159
+10-fold StratifiedGroupKFold by Gene (secondary),D — Baseline + RBP + RegulomeDB,8,96,9,0.3333333333333333,0.25,0.15,
+10-fold StratifiedGroupKFold by Gene (secondary),D — Baseline + RBP + RegulomeDB,9,97,8,0.5,0.4444444444444444,0.25,
+10-fold StratifiedGroupKFold by Gene (secondary),D — Baseline + RBP + RegulomeDB,10,97,8,0.375,0.3333333333333333,0.12,
+10-fold StratifiedGroupKFold by Coordinate (primary),D — Baseline + RBP + RegulomeDB,1,94,11,0.36363636363636365,0.3,0.2333333333333333,0.7402777777777777
+10-fold StratifiedGroupKFold by Coordinate (primary),D — Baseline + RBP + RegulomeDB,2,94,11,0.5454545454545454,0.5333333333333333,0.4809523809523809,0.9133333333333333
+10-fold StratifiedGroupKFold by Coordinate (primary),D — Baseline + RBP + RegulomeDB,3,94,11,0.5454545454545454,0.5333333333333333,0.5285714285714285,0.8016666666666665
+10-fold StratifiedGroupKFold by Coordinate (primary),D — Baseline + RBP + RegulomeDB,4,94,11,0.5454545454545454,0.4,0.42666666666666664,0.7983333333333333
+10-fold StratifiedGroupKFold by Coordinate (primary),D — Baseline + RBP + RegulomeDB,5,94,11,0.7272727272727273,0.6,0.5428571428571429,0.9494444444444445
+10-fold StratifiedGroupKFold by Coordinate (primary),D — Baseline + RBP + RegulomeDB,6,95,10,0.6,0.5333333333333333,0.5066666666666666,0.8260912698412698
+10-fold StratifiedGroupKFold by Coordinate (primary),D — Baseline + RBP + RegulomeDB,7,95,10,0.8,0.7333333333333333,0.6647619047619047,0.9301587301587301
+10-fold StratifiedGroupKFold by Coordinate (primary),D — Baseline + RBP + RegulomeDB,8,95,10,0.5,0.5,0.4533333333333333,0.851388888888889
+10-fold StratifiedGroupKFold by Coordinate (primary),D — Baseline + RBP + RegulomeDB,9,95,10,0.6,0.4666666666666666,0.41142857142857137,0.7953373015873015
+10-fold StratifiedGroupKFold by Coordinate (primary),D — Baseline + RBP + RegulomeDB,10,95,10,0.7,0.6333333333333333,0.5933333333333333,0.930952380952381
+10-fold StratifiedKFold (benchmark),E — Baseline + RBP + RegulomeDB + TSS,1,94,11,0.2727272727272727,0.3333333333333333,0.3142857142857143,0.7649999999999999
+10-fold StratifiedKFold (benchmark),E — Baseline + RBP + RegulomeDB + TSS,2,94,11,0.8181818181818182,0.7333333333333333,0.71,0.9466666666666667
+10-fold StratifiedKFold (benchmark),E — Baseline + RBP + RegulomeDB + TSS,3,94,11,0.5454545454545454,0.4666666666666666,0.4800000000000001,0.8627777777777779
+10-fold StratifiedKFold (benchmark),E — Baseline + RBP + RegulomeDB + TSS,4,94,11,0.36363636363636365,0.29999999999999993,0.31714285714285717,0.7322222222222223
+10-fold StratifiedKFold (benchmark),E — Baseline + RBP + RegulomeDB + TSS,5,94,11,0.5454545454545454,0.4666666666666667,0.41142857142857137,0.8800000000000001
+10-fold StratifiedKFold (benchmark),E — Baseline + RBP + RegulomeDB + TSS,6,95,10,0.6,0.4333333333333333,0.3833333333333333,0.8861111111111111
+10-fold StratifiedKFold (benchmark),E — Baseline + RBP + RegulomeDB + TSS,7,95,10,0.5,0.36666666666666664,0.38476190476190475,0.7920634920634921
+10-fold StratifiedKFold (benchmark),E — Baseline + RBP + RegulomeDB + TSS,8,95,10,0.5,0.4666666666666667,0.3466666666666667,0.9398809523809524
+10-fold StratifiedKFold (benchmark),E — Baseline + RBP + RegulomeDB + TSS,9,95,10,0.6,0.4666666666666666,0.4714285714285714,0.9111111111111111
+10-fold StratifiedKFold (benchmark),E — Baseline + RBP + RegulomeDB + TSS,10,95,10,0.5,0.5333333333333333,0.4276190476190475,0.9017857142857142
+10-fold StratifiedGroupKFold by Gene (secondary),E — Baseline + RBP + RegulomeDB + TSS,1,85,20,0.05,0.1,0.03333333333333333,0.4688644688644688
+10-fold StratifiedGroupKFold by Gene (secondary),E — Baseline + RBP + RegulomeDB + TSS,2,91,14,0.07142857142857142,0.125,0.08,
+10-fold StratifiedGroupKFold by Gene (secondary),E — Baseline + RBP + RegulomeDB + TSS,3,95,10,0.1,0.16666666666666666,0.1,
+10-fold StratifiedGroupKFold by Gene (secondary),E — Baseline + RBP + RegulomeDB + TSS,4,95,10,0.4,0.5555555555555555,0.22222222222222224,
+10-fold StratifiedGroupKFold by Gene (secondary),E — Baseline + RBP + RegulomeDB + TSS,5,97,8,0.0,0.0,0.0,
+10-fold StratifiedGroupKFold by Gene (secondary),E — Baseline + RBP + RegulomeDB + TSS,6,97,8,0.5,0.375,0.25,
+10-fold StratifiedGroupKFold by Gene (secondary),E — Baseline + RBP + RegulomeDB + TSS,7,95,10,0.0,0.0,0.0,0.21726190476190474
+10-fold StratifiedGroupKFold by Gene (secondary),E — Baseline + RBP + RegulomeDB + TSS,8,96,9,0.5555555555555556,0.41666666666666663,0.2833333333333333,
+10-fold StratifiedGroupKFold by Gene (secondary),E — Baseline + RBP + RegulomeDB + TSS,9,97,8,0.375,0.3333333333333333,0.17142857142857143,
+10-fold StratifiedGroupKFold by Gene (secondary),E — Baseline + RBP + RegulomeDB + TSS,10,97,8,0.75,0.7777777777777777,0.4800000000000001,
+10-fold StratifiedGroupKFold by Coordinate (primary),E — Baseline + RBP + RegulomeDB + TSS,1,94,11,0.45454545454545453,0.36666666666666664,0.3333333333333333,0.7258333333333333
+10-fold StratifiedGroupKFold by Coordinate (primary),E — Baseline + RBP + RegulomeDB + TSS,2,94,11,0.6363636363636364,0.6,0.519047619047619,0.8633333333333333
+10-fold StratifiedGroupKFold by Coordinate (primary),E — Baseline + RBP + RegulomeDB + TSS,3,94,11,0.5454545454545454,0.5333333333333333,0.5142857142857142,0.8016666666666665
+10-fold StratifiedGroupKFold by Coordinate (primary),E — Baseline + RBP + RegulomeDB + TSS,4,94,11,0.6363636363636364,0.4666666666666666,0.49142857142857144,0.8483333333333333
+10-fold StratifiedGroupKFold by Coordinate (primary),E — Baseline + RBP + RegulomeDB + TSS,5,94,11,0.6363636363636364,0.5333333333333333,0.4833333333333333,0.9494444444444445
+10-fold StratifiedGroupKFold by Coordinate (primary),E — Baseline + RBP + RegulomeDB + TSS,6,95,10,0.6,0.5333333333333333,0.5066666666666666,0.8260912698412698
+10-fold StratifiedGroupKFold by Coordinate (primary),E — Baseline + RBP + RegulomeDB + TSS,7,95,10,0.8,0.7333333333333333,0.6647619047619047,0.9904761904761905
+10-fold StratifiedGroupKFold by Coordinate (primary),E — Baseline + RBP + RegulomeDB + TSS,8,95,10,0.5,0.4666666666666666,0.40476190476190477,0.8454365079365079
+10-fold StratifiedGroupKFold by Coordinate (primary),E — Baseline + RBP + RegulomeDB + TSS,9,95,10,0.6,0.4666666666666666,0.41142857142857137,0.7144841269841271
+10-fold StratifiedGroupKFold by Coordinate (primary),E — Baseline + RBP + RegulomeDB + TSS,10,95,10,0.6,0.5333333333333333,0.49333333333333335,0.893452380952381
+10-fold StratifiedKFold (benchmark),F — Baseline + REF,1,94,11,0.5454545454545454,0.5333333333333333,0.54,0.8933333333333333
+10-fold StratifiedKFold (benchmark),F — Baseline + REF,2,94,11,0.8181818181818182,0.7333333333333333,0.71,0.9491666666666667
+10-fold StratifiedKFold (benchmark),F — Baseline + REF,3,94,11,0.6363636363636364,0.5666666666666667,0.5733333333333333,0.8644444444444446
+10-fold StratifiedKFold (benchmark),F — Baseline + REF,4,94,11,0.36363636363636365,0.29999999999999993,0.2742857142857143,0.7494444444444445
+10-fold StratifiedKFold (benchmark),F — Baseline + REF,5,94,11,0.45454545454545453,0.4333333333333333,0.37333333333333335,0.76
+10-fold StratifiedKFold (benchmark),F — Baseline + REF,6,95,10,0.6,0.4333333333333333,0.39333333333333337,0.851388888888889
+10-fold StratifiedKFold (benchmark),F — Baseline + REF,7,95,10,0.7,0.6333333333333333,0.5980952380952381,0.8365079365079365
+10-fold StratifiedKFold (benchmark),F — Baseline + REF,8,95,10,0.5,0.4666666666666667,0.3633333333333333,0.8863095238095238
+10-fold StratifiedKFold (benchmark),F — Baseline + REF,9,95,10,0.6,0.4666666666666666,0.4714285714285714,0.9174603174603174
+10-fold StratifiedKFold (benchmark),F — Baseline + REF,10,95,10,0.5,0.5333333333333333,0.4276190476190475,0.8863095238095238
+10-fold StratifiedGroupKFold by Gene (secondary),F — Baseline + REF,1,85,20,0.1,0.2,0.05714285714285714,0.5361721611721612
+10-fold StratifiedGroupKFold by Gene (secondary),F — Baseline + REF,2,91,14,0.07142857142857142,0.125,0.08,
+10-fold StratifiedGroupKFold by Gene (secondary),F — Baseline + REF,3,95,10,0.2,0.3333333333333333,0.17333333333333334,
+10-fold StratifiedGroupKFold by Gene (secondary),F — Baseline + REF,4,95,10,0.2,0.3333333333333333,0.16,
+10-fold StratifiedGroupKFold by Gene (secondary),F — Baseline + REF,5,97,8,0.0,0.0,0.0,
+10-fold StratifiedGroupKFold by Gene (secondary),F — Baseline + REF,6,97,8,0.5,0.375,0.26666666666666666,
+10-fold StratifiedGroupKFold by Gene (secondary),F — Baseline + REF,7,95,10,0.1,0.1,0.03636363636363636,0.3578373015873016
+10-fold StratifiedGroupKFold by Gene (secondary),F — Baseline + REF,8,96,9,0.3333333333333333,0.25,0.15,
+10-fold StratifiedGroupKFold by Gene (secondary),F — Baseline + REF,9,97,8,0.5,0.4444444444444444,0.25,
+10-fold StratifiedGroupKFold by Gene (secondary),F — Baseline + REF,10,97,8,0.375,0.3333333333333333,0.12,
+10-fold StratifiedGroupKFold by Coordinate (primary),F — Baseline + REF,1,94,11,0.36363636363636365,0.3,0.2333333333333333,0.7625
+10-fold StratifiedGroupKFold by Coordinate (primary),F — Baseline + REF,2,94,11,0.6363636363636364,0.7333333333333333,0.6809523809523809,0.9133333333333333
+10-fold StratifiedGroupKFold by Coordinate (primary),F — Baseline + REF,3,94,11,0.5454545454545454,0.5333333333333333,0.5142857142857142,0.8099999999999999
+10-fold StratifiedGroupKFold by Coordinate (primary),F — Baseline + REF,4,94,11,0.6363636363636364,0.6,0.5599999999999999,0.8466666666666667
+10-fold StratifiedGroupKFold by Coordinate (primary),F — Baseline + REF,5,94,11,0.7272727272727273,0.6,0.5714285714285714,0.9577777777777777
+10-fold StratifiedGroupKFold by Coordinate (primary),F — Baseline + REF,6,95,10,0.7,0.6333333333333333,0.5866666666666667,0.8307539682539684
+10-fold StratifiedGroupKFold by Coordinate (primary),F — Baseline + REF,7,95,10,0.7,0.5333333333333333,0.5314285714285714,0.8634920634920636
+10-fold StratifiedGroupKFold by Coordinate (primary),F — Baseline + REF,8,95,10,0.5,0.5,0.4533333333333333,0.775
+10-fold StratifiedGroupKFold by Coordinate (primary),F — Baseline + REF,9,95,10,0.5,0.36666666666666664,0.3380952380952381,0.879563492063492
+10-fold StratifiedGroupKFold by Coordinate (primary),F — Baseline + REF,10,95,10,0.7,0.6333333333333333,0.5933333333333334,0.8867063492063492
+10-fold StratifiedKFold (benchmark),G — Baseline + ALT,1,94,11,0.5454545454545454,0.5333333333333333,0.54,0.8966666666666667
+10-fold StratifiedKFold (benchmark),G — Baseline + ALT,2,94,11,0.8181818181818182,0.7333333333333333,0.71,0.9041666666666668
+10-fold StratifiedKFold (benchmark),G — Baseline + ALT,3,94,11,0.6363636363636364,0.5666666666666667,0.5733333333333333,0.93
+10-fold StratifiedKFold (benchmark),G — Baseline + ALT,4,94,11,0.45454545454545453,0.5,0.4076190476190476,0.7694444444444445
+10-fold StratifiedKFold (benchmark),G — Baseline + ALT,5,94,11,0.45454545454545453,0.4333333333333333,0.3742857142857143,0.8355555555555556
+10-fold StratifiedKFold (benchmark),G — Baseline + ALT,6,95,10,0.6,0.4333333333333333,0.39333333333333337,0.8736111111111111
+10-fold StratifiedKFold (benchmark),G — Baseline + ALT,7,95,10,0.5,0.36666666666666664,0.38476190476190475,0.8047619047619048
+10-fold StratifiedKFold (benchmark),G — Baseline + ALT,8,95,10,0.5,0.4666666666666667,0.3633333333333333,0.8988095238095237
+10-fold StratifiedKFold (benchmark),G — Baseline + ALT,9,95,10,0.7,0.6666666666666666,0.5599999999999999,0.8984126984126984
+10-fold StratifiedKFold (benchmark),G — Baseline + ALT,10,95,10,0.5,0.5333333333333333,0.4276190476190475,0.9238095238095237
+10-fold StratifiedGroupKFold by Gene (secondary),G — Baseline + ALT,1,85,20,0.05,0.1,0.06666666666666667,0.5405982905982906
+10-fold StratifiedGroupKFold by Gene (secondary),G — Baseline + ALT,2,91,14,0.07142857142857142,0.125,0.08,
+10-fold StratifiedGroupKFold by Gene (secondary),G — Baseline + ALT,3,95,10,0.8,0.6666666666666666,0.41794871794871796,
+10-fold StratifiedGroupKFold by Gene (secondary),G — Baseline + ALT,4,95,10,0.2,0.3333333333333333,0.13333333333333333,
+10-fold StratifiedGroupKFold by Gene (secondary),G — Baseline + ALT,5,97,8,0.0,0.0,0.0,
+10-fold StratifiedGroupKFold by Gene (secondary),G — Baseline + ALT,6,97,8,0.5,0.375,0.26666666666666666,
+10-fold StratifiedGroupKFold by Gene (secondary),G — Baseline + ALT,7,95,10,0.0,0.0,0.0,0.36230158730158735
+10-fold StratifiedGroupKFold by Gene (secondary),G — Baseline + ALT,8,96,9,0.3333333333333333,0.25,0.15,
+10-fold StratifiedGroupKFold by Gene (secondary),G — Baseline + ALT,9,97,8,0.5,0.4444444444444444,0.25,
+10-fold StratifiedGroupKFold by Gene (secondary),G — Baseline + ALT,10,97,8,0.375,0.3333333333333333,0.10909090909090909,
+10-fold StratifiedGroupKFold by Coordinate (primary),G — Baseline + ALT,1,94,11,0.36363636363636365,0.3,0.22000000000000003,0.7766666666666666
+10-fold StratifiedGroupKFold by Coordinate (primary),G — Baseline + ALT,2,94,11,0.5454545454545454,0.5333333333333333,0.4809523809523809,0.9216666666666666
+10-fold StratifiedGroupKFold by Coordinate (primary),G — Baseline + ALT,3,94,11,0.5454545454545454,0.5333333333333333,0.5285714285714285,0.8099999999999999
+10-fold StratifiedGroupKFold by Coordinate (primary),G — Baseline + ALT,4,94,11,0.5454545454545454,0.4,0.4076190476190476,0.8066666666666666
+10-fold StratifiedGroupKFold by Coordinate (primary),G — Baseline + ALT,5,94,11,0.8181818181818182,0.8,0.7047619047619047,1.0
+10-fold StratifiedGroupKFold by Coordinate (primary),G — Baseline + ALT,6,95,10,0.6,0.5333333333333333,0.5066666666666666,0.8356150793650794
+10-fold StratifiedGroupKFold by Coordinate (primary),G — Baseline + ALT,7,95,10,0.9,0.9333333333333332,0.9314285714285715,0.9523809523809523
+10-fold StratifiedGroupKFold by Coordinate (primary),G — Baseline + ALT,8,95,10,0.4,0.29999999999999993,0.32,0.7880952380952381
+10-fold StratifiedGroupKFold by Coordinate (primary),G — Baseline + ALT,9,95,10,0.6,0.4666666666666666,0.41142857142857137,0.7904761904761906
+10-fold StratifiedGroupKFold by Coordinate (primary),G — Baseline + ALT,10,95,10,0.8,0.8333333333333333,0.8266666666666665,0.930952380952381
